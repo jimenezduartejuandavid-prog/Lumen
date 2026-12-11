@@ -7,7 +7,17 @@
 <meta name="description" content="Lumen: Palabra y oración católica, con lectura en voz alta y guía para meditar.">
 <title>Lumen · Palabra y oración</title>
 <meta name="claude:search" content="Lumen es una página católica de Palabra y oración. Permite buscar pasajes bíblicos por tema, rezar oraciones y el Rosario, ver el calendario litúrgico y escuchar todo en voz alta con una guía. Tiene un diseño nocturno con un rosetón dorado y morado.">
-<style>
+<link rel="manifest" href="manifest.json">
+<script src="https://cdn.onesignal.com/sdks/web/v16/OneSignalSDK.page.js" defer></script>
+<script>
+  window.OneSignalDeferred = window.OneSignalDeferred || [];
+  OneSignalDeferred.push(async function(OneSignal) {
+    await OneSignal.init({
+      appId: "6e99ef5c-2ed9-4228-8124-950145c99f71",
+    });
+  });
+</script>
+  <style>
 :root{--ink:#120f26;--ink2:#1e1743;--gold:#e3b95f;--gold2:#f3d99b;--ivory:#f6eddb;--mute:#b9afd1;--card:rgba(255,255,255,.065);--line:rgba(227,185,95,.28);--serif:"Iowan Old Style",Palatino,Georgia,serif;--fs:1.08rem}
 *{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
 html,body{height:100%;overflow:hidden}
